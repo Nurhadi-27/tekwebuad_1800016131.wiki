@@ -14,4 +14,4 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 3.       Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
 4.       Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
 
-![](C:\Users\Windows\Dropbox\Screenshots)
+![Capture](https://user-images.githubusercontent.com/62319906/76926801-d8be5680-690f-11ea-8236-6f7f1c0531ee.PNG)
