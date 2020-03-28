@@ -9,3 +9,10 @@
 5. Agar membuktikan bahwa installan-Nya sudah benar mari kita jalankan di cmd dengan cara ketikan ng-serve 
 
 6. Lalu kita buka chrome atau browser yang kamu miliki dan ketikan localhost:4200 
+
+ 	app-routing.module.ts 	Add files via upload 	2 minutes ago
+	app.component.html 	Add files via upload 	2 minutes ago
+	app.component.spec.ts 	Add files via upload 	2 minutes ago
+	app.component.ts 	Add files via upload 	2 minutes ago
+	app.module.ts 	Add files via upload 	2 minutes ago
+	halaman-utama.html 	Add files via upload 	2 minutes ago
