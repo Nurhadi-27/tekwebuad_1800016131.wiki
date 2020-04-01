@@ -3,7 +3,7 @@
 
 
 2. buatlah folder baru di dalam folder app dengan cara gitbash dan menuliskan ng generate
-
+![Screenshot 2020-04-01 20 22 06](https://user-images.githubusercontent.com/62319906/78156010-6188d680-7468-11ea-96a0-76477eb22707.png)
 
 3. masuk pada file app-routing.module.html import file yang akan di panggil pada web 
 
