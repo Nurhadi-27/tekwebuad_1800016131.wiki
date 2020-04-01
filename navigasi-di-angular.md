@@ -1,4 +1,5 @@
 1. buka localhost dengan masuk pada folder yang sudah di siapkan melalui CMD
+![Capture11](https://user-images.githubusercontent.com/62319906/78155709-035bf380-7468-11ea-8596-6c0b65f36a24.PNG)
 
 
 2. buatlah folder baru di dalam folder app dengan cara gitbash dan menuliskan ng generate
