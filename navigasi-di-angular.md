@@ -15,3 +15,4 @@
 ![Screenshot 2020-04-01 22 14 51](https://user-images.githubusercontent.com/62319906/78156212-ab71bc80-7468-11ea-8a02-7241cdbf6239.png)
 
 6. begini tampilan akhirnya..
+![Screenshot 2020-04-01 22 16 08](https://user-images.githubusercontent.com/62319906/78157017-b11bd200-7469-11ea-86f3-a90a2e967ccb.png)
